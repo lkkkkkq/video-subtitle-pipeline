@@ -1,0 +1,15 @@
+# 输出文件
+output/
+videos/
+
+# cookies 
+cookies.txt
+
+# Python 缓存
+__pycache__/
+*.pyc
+venv/
+
+# 压缩包
+*.zip
+*.tar.gz

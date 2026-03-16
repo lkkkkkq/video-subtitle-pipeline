@@ -1,0 +1,13 @@
+# ── 核心依赖 ─────────────────────────────────────────────────────────────────
+yt-dlp>=2024.1.0          # 视频下载器（支持 YouTube 及 1000+ 网站）
+openai-whisper>=20231117  # 本地语音转文字（OpenAI 开源版）
+
+# ── 翻译后端（二选一，也可同时安装）────────────────────────────────────────
+deep-translator>=1.11.4   # Google 翻译封装（免费，联网）
+# 以下为 Helsinki 本地模型所需（离线翻译）:
+# transformers>=4.38.0
+# sentencepiece>=0.2.0
+# torch>=2.0.0            # CPU 版: pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+# ── 工具库 ───────────────────────────────────────────────────────────────────
+ffmpeg-python>=0.2.0      # FFmpeg Python 绑定（系统仍需安装 ffmpeg 二进制）
